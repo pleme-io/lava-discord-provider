@@ -87,10 +87,10 @@
                   ];
                 };
                 config = {
-                  Entrypoint = [ "/bin/sh" ];
+                  Entrypoint = [ "/bin/cp" ];
                   Cmd = [
-                    "-c"
-                    "cp /bin/terraform-provider-discord /plugins/terraform-provider-discord"
+                    "/bin/terraform-provider-discord"
+                    "/plugins/terraform-provider-discord"
                   ];
                 };
               }
